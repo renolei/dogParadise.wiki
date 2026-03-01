@@ -40,10 +40,10 @@
 第三，文档规则：生成文档的规范
 第四，Git 规则：生成规范的提交记录
 
-![[Pasted image 20260228123449.png]]
+<img width="1020" height="363" alt="image" src="https://github.com/user-attachments/assets/f79e848b-7a8a-4e8a-a9db-45b853429537" />
 
 **项目rules**
-![[Pasted image 20260228123741.png]]
+<img width="1322" height="608" alt="image" src="https://github.com/user-attachments/assets/6708c3b6-9a0e-4a73-9f0d-4b7e3e3e6aff" />
 
 准备好两份rules：
 一个rules是描述java编程规范和分层结构。
@@ -93,17 +93,17 @@ markdown
 cursor生成原型界面、正式页面，及接口文档
 
 ### 六、后端开发
-
-![[Pasted image 20260225224205.png]]
+<img width="877" height="810" alt="image" src="https://github.com/user-attachments/assets/422a7778-9ad3-4d38-91a5-abd70d10b44c" />
 cursor重点生成service层。
 
 
-![[Pasted image 20260225214648.png]]
+<img width="824" height="1248" alt="image" src="https://github.com/user-attachments/assets/83285f98-50d6-4403-9151-a8f65b88f12f" />
 
 
 ### 数据库初始化
 直接执行cursor生成的001_init_schema.sql脚本（前提条件：本地已经安装了数据库，如MySQL。Spring的配置中配置了datasource信息）
-![[Pasted image 20260225221407.png]]
+<img width="865" height="595" alt="image" src="https://github.com/user-attachments/assets/b2bebb32-432e-4deb-b0cc-0139a1fc4bec" />
+
 #### 生成Mapper
 根据表结构生成mapper，mapper一般是通用的，可以用下面的提示词生成
 
@@ -131,16 +131,13 @@ cursor重点生成service层。
 
 
 
-![[Pasted image 20260228125323.png]]
-
+<img width="847" height="1206" alt="image" src="https://github.com/user-attachments/assets/dd44874b-9bb8-45e5-a735-92069dcba473" />
 
 
 测试问题：
-![[Pasted image 20260228182441.png]]
-
+<img width="816" height="778" alt="image" src="https://github.com/user-attachments/assets/48269ee8-9eeb-409b-99f8-ab6dd127d795" />
 修复：
-![[Pasted image 20260228182543.png]]
-
+<img width="857" height="886" alt="image" src="https://github.com/user-attachments/assets/88499b80-4ea1-4d4c-8b65-8d05ee31b915" />
 
 
 
